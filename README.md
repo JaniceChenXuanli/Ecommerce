@@ -138,6 +138,30 @@ pip install -r requirements.txt
 
 ---
 
+
+## Preprocessing Pipeline
+
+The preprocessing workflow has been modularised into `src/preprocessing.py`.
+
+The module provides reusable preprocessing functions for model development, including:
+
+- prevention of target leakage;
+- optional customer feature engineering;
+- consistent train-validation-test splitting;
+- missing-value imputation;
+- numerical feature scaling using StandardScaler;
+- categorical feature encoding using OneHotEncoder;
+- validation of feature assignments; and
+- retrieval of processed feature names for model interpretation.
+
+
+
+
+
+
+
+
+
 ## Author
 
 Janice Tan
