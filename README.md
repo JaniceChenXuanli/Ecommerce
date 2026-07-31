@@ -155,7 +155,17 @@ The module provides reusable preprocessing functions for model development, incl
 - retrieval of processed feature names for model interpretation.
 
 
+## Final Model Selection
 
+Three regression models were evaluated.
+
+• Linear Regression
+• Random Forest
+• XGBoost
+
+Model selection was based on validation RMSE.
+
+The selected model was subsequently evaluated on the untouched test dataset.
 
 
 

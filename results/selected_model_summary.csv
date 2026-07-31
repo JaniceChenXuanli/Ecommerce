@@ -1,0 +1,2 @@
+Selected Model,Selection Metric,Selection Rule
+Linear Regression,Validation RMSE,Lowest held-out validation RMSE

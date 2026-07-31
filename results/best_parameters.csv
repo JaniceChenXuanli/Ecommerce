@@ -1,0 +1,4 @@
+Model,Best Parameters,Best CV RMSE
+Linear Regression,"{""model__fit_intercept"": false, ""model__positive"": false}",36.1829815248662
+Random Forest,"{""model__max_depth"": 12, ""model__max_features"": 0.8, ""model__min_samples_leaf"": 2, ""model__min_samples_split"": 5, ""model__n_estimators"": 200}",48.725640330525955
+XGBoost,"{""model__colsample_bytree"": 0.8, ""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__min_child_weight"": 1, ""model__n_estimators"": 200, ""model__reg_alpha"": 0, ""model__reg_lambda"": 5, ""model__subsample"": 0.8}",45.40833305252397
