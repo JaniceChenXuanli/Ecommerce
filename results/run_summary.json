@@ -1,0 +1,10 @@
+{
+  "selected_model": "Linear Regression",
+  "selection_metric": "Validation RMSE",
+  "test_metrics": {
+    "RMSE": 77.38940563702128,
+    "MAE": 22.58316786571273,
+    "R\u00b2": 0.9600809101986947
+  },
+  "model_path": "/Users/janicechenxuanli/AIAP/AIAP-Practice/Ecommerce_AIAP /models/final_linear_regression.pkl"
+}

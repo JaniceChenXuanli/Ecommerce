@@ -1,0 +1,6 @@
+Improvement,Expected Benefit,Implementation Example
+Collect additional customer features,Capture more customer behaviour,"Marketing engagement, demographics, browsing behaviour"
+Evaluate additional machine learning models,Improve predictive accuracy,"LightGBM, CatBoost, Neural Networks"
+Develop specialised models for high-value customers,Reduce prediction errors for extreme customers,Segment customers before modelling
+Monitor model performance after deployment,Detect model performance degradation,"Monitor RMSE, MAE and R² over time"
+Automate model retraining,Keep predictions up-to-date as customer behaviour changes,Scheduled retraining using newly collected customer data

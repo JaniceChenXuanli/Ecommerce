@@ -1,2 +1,2 @@
-Selected Model,Selection Metric,Selection Rule
-Linear Regression,Validation RMSE,Lowest held-out validation RMSE
+Selected Model,Selection Metric,Test RMSE,Test MAE,Test R²,Model Path
+Linear Regression,Validation RMSE,77.38940563702128,22.58316786571273,0.9600809101986947,/Users/janicechenxuanli/AIAP/AIAP-Practice/Ecommerce_AIAP /models/final_linear_regression.pkl

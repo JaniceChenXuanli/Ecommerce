@@ -1,0 +1,6 @@
+Limitation,Potential Impact,Possible Improvement
+Synthetic dataset,Model performance may not fully represent real-world customer behaviour.,Evaluate the model using real production data.
+Linear model assumption,Linear relationships may oversimplify complex purchasing behaviour.,Evaluate additional non-linear algorithms.
+Limited customer features,Important behavioural information may be missing.,Include richer behavioural and demographic features.
+Prediction uncertainty for extreme customers,Prediction errors were larger for exceptionally high-value customers.,Develop specialised models for high-value customer segments.
+No external business factors,Macroeconomic and seasonal influences were not considered.,"Include promotional, seasonal and external business variables."

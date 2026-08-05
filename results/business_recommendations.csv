@@ -1,0 +1,6 @@
+Model Finding,Business Interpretation,Recommended Action
+Estimated historical spend had the largest positive coefficient,Customers with stronger historical spending tend to receive higher CLV predictions,Use historical spending to identify and prioritise high-potential customers
+Average order value had a positive coefficient,Customers placing higher-value orders tend to have higher predicted CLV,"Develop cross-selling, bundling and premium-product strategies to increase order value"
+Total purchase count and annualised frequency had positive coefficients,More frequent and repeated purchases are associated with higher predicted CLV,Encourage repeat purchases through retention campaigns and timely engagement
+Product category diversity had a positive coefficient,Customers purchasing across more categories tend to have higher predicted CLV,Promote relevant products across categories to deepen customer relationships
+"Largest errors occurred among unusually active, high-spending customers",High-value customers may have more complex behaviour and less reliable individual predictions,Apply manual review or specialised segmentation for exceptionally high-value customers
